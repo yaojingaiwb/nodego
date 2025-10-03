@@ -1,0 +1,13 @@
+curl_cffi
+fake_useragent
+faker
+asyncio
+aiofiles
+loguru
+patchright
+logmagix
+colorama
+playwright
+
+# 安装完成后运行以下命令安装浏览器：
+# python -m patchright install chromium
